@@ -786,21 +786,6 @@ Through this project, practical experience was gained in data analytics, SQL, st
 
 ## 18. Author
 
-**Raju Punyamurthi**
-
-Aspiring Data Analyst interested in data analytics, business intelligence, and machine learning.
-
-**Technical Skills:**
-- Python
-- SQL (MySQL)
-- Excel
-- Power BI
-- Exploratory Data Analysis
-- Statistics
-- Machine Learning
-
-**Connect with me:**
-- **GitHub:** [Your GitHub Profile](## 18. Author
 
 **Raju Punyamurthi**
 
